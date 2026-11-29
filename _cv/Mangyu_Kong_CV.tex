@@ -17,6 +17,10 @@
 {\bodyfontlight\fontsize{9.6pt}{12.2pt}\selectfont\color{text}#3}\\*
 {\bodyfont\fontsize{9.3pt}{12pt}\selectfont\color{awesome}\href{#2}{#4}}\par\vspace{1.8mm}}
 \newcommand{\outputitem}[3]{\par\noindent{\bodyfont\fontsize{9.6pt}{12.5pt}\selectfont\color{text}\textbf{#1}\enspace #2\enspace {\color{graytext}#3}}\par\vspace{1.6mm}}
+\newcommand{\otherpaper}[4]{%
+  \par\noindent{\bodyfont\fontsize{10pt}{12pt}\selectfont\color{black}\href{#2}{#1}}\par\nobreak
+  \noindent{\bodyfontlight\fontsize{9.3pt}{11pt}\selectfont\color{text}%
+    \ifstrempty{#3}{}{{\bodyfont\color{awesome}#3}\quad}#4\par}\vspace{1.2mm}}
 \newcommand{\own}{\underline{Mangyu Kong}}
 \name{Mangyu}{Kong}
 \position{Ph.D. Student, Yonsei University}
@@ -41,7 +45,7 @@
 \end{cventries}
 
 \cvsection{Publications}\par\vspace{2mm}
-\subhead{International Conference Papers}
+\subhead{International Flagship Conference Papers}
 \paper{Rethinking Pose Refinement in 3D Gaussian Splatting under Pose Prior and Geometric Uncertainty}
 {https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Rethinking_Pose_Refinement_in_3D_Gaussian_Splatting_under_Pose_Prior_CVPR_2026_paper.html}
 {\own, Jaewon Lee, Seongwon Lee, Euntai Kim}{CVPR 2026}
@@ -53,13 +57,20 @@
 {https://proceedings.bmvc2023.org/825/}{\own, Seongwon Lee, Euntai Kim}{BMVC 2023}
 
 \subhead{Preprints and Other Conference Work}
-\outputitem{TeamField.}{\href{https://jinxxo-j.github.io/TeamField/}{Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields}.}{Co-author; under review, 2026.}
-\outputitem{ICROS 2026.}{\href{https://cilab.yonsei.ac.kr/others/}{Efficient Place Recognition via Aggregation Token-Based Token Merging} (translated title).}{Jinwoo Jang, Jaewon Lee, \own, Euntai Kim.}
-\outputitem{ICROS 2026.}{\href{https://cilab.yonsei.ac.kr/others/}{PCR-VPR: Pose-Constrained Retrieval-based VPR for 3D LiDAR Localization Recovery}.}{Jaewon Lee, Jinwoo Jang, \own, Euntai Kim.}
-\outputitem{DGS-SLAM.}{\href{https://arxiv.org/abs/2411.10722}{Gaussian Splatting SLAM in Dynamic Environment}.}{First author; arXiv, 2024.}
-\outputitem{GeomGS.}{\href{https://arxiv.org/abs/2501.13417}{LiDAR-Guided Geometry-Aware Gaussian Splatting for Robot Localization}.}{Co-author; arXiv, 2025.}
-\outputitem{ICCAS 2025.}{\href{https://ras.papercept.net/conferences/conferences/ICCAS25/program/ICCAS25_ContentListWeb_4.html}{Empowering 4D Gaussian Splatting with Semantic Feature Embeddings for Dynamic Scene Modeling}.}{First author; poster and extended abstract.}
-\outputitem{KRoC 2024.}{\href{https://cilab.yonsei.ac.kr/others/}{Fine to Coarse: A Multi-Decoder Approach for Detailed 3D Mapping in Grid-Based NeRF}.}{First author; domestic conference.}
+\otherpaper{TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields}
+{https://jinxxo-j.github.io/TeamField/}{}{Jinwoo Jang, Jaewon Lee, \own, Minsu Jeon, HyungGi Jo, Euntai Kim \quad \textit{Under review, 2026}}
+\otherpaper{Efficient Place Recognition via Aggregation Token-Based Token Merging \textit{(translated title)}}
+{https://cilab.yonsei.ac.kr/others/}{ICROS 2026}{Jinwoo Jang, Jaewon Lee, \own, Euntai Kim}
+\otherpaper{PCR-VPR: Pose-Constrained Retrieval-based VPR for 3D LiDAR Localization Recovery}
+{https://cilab.yonsei.ac.kr/others/}{ICROS 2026}{Jaewon Lee, Jinwoo Jang, \own, Euntai Kim}
+\otherpaper{GeomGS: LiDAR-Guided Geometry-Aware Gaussian Splatting for Robot Localization}
+{https://arxiv.org/abs/2501.13417}{}{Jaewon Lee, \own, Minseong Park, Euntai Kim \quad \textit{arXiv, 2025}}
+\otherpaper{Empowering 4D Gaussian Splatting with Semantic Feature Embeddings for Dynamic Scene Modeling}
+{https://ras.papercept.net/conferences/conferences/ICCAS25/program/ICCAS25_ContentListWeb_4.html}{ICCAS 2025}{\own, Jaewon Lee, Euntai Kim \quad \textit{Poster and extended abstract}}
+\otherpaper{DGS-SLAM: Gaussian Splatting SLAM in Dynamic Environment}
+{https://arxiv.org/abs/2411.10722}{}{\own, Jaewon Lee, Seongwon Lee, Euntai Kim \quad \textit{arXiv, 2024}}
+\otherpaper{Fine to Coarse: A Multi-Decoder Approach for Detailed 3D Mapping in Grid-Based NeRF}
+{https://cilab.yonsei.ac.kr/others/}{KRoC 2024}{\own, Jinwoo Jang, Euntai Kim}
 
 
 \newpage
