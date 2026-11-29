@@ -20,6 +20,7 @@ profile:
         50, Yonsei-ro, Seodaemun-gu, Seoul, Republic of Korea<br>
         <a href="https://scholar.google.com/citations?user=zVzxad8AAAAJ&hl=ko"><b>Google Scholar</b></a>
         | <a href="https://github.com/kmk97"><b>GitHub</b></a>
+        | <a href="/assets/pdf/Mangyu_Kong_CV.pdf"><b>CV (PDF)</b></a>
       </p>
     </div>
 selected_papers: true # includes a list of papers marked as "selected={true}"

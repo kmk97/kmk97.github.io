@@ -1,0 +1,103 @@
+% Based on the classic Awesome-CV by Claud D. Park, commit af2d81a.
+\documentclass[11pt,a4paper]{awesome-cv-classic}
+\usepackage{tabularx}
+\geometry{left=1.4cm,right=1.4cm,top=2.1cm,bottom=1.85cm,footskip=.85cm}
+\colorlet{awesome}{awesome-skyblue}
+\setbool{acvSectionColorHighlight}{false}
+\renewcommand{\acvSectionTopSkip}{4.0mm}
+\renewcommand{\acvSectionContentTopSkip}{2.7mm}
+\renewcommand*{\sectionstyle}[1]{{\fontsize{16pt}{17pt}\bodyfont\bfseries\color{awesome} #1}\hspace{1.6mm}}
+\renewcommand*{\headerfirstnamestyle}[1]{{\fontsize{32pt}{34pt}\headerfont\bfseries\color{text} #1}}
+\renewcommand*{\headerpositionstyle}[1]{{\fontsize{10pt}{12pt}\bodyfont\scshape\color{awesome} #1}}
+\renewcommand*{\headersocialstyle}[1]{{\fontsize{7.6pt}{10pt}\headerfont\color{awesome} #1}}
+\renewcommand*{\descriptionstyle}[1]{{\fontsize{9.8pt}{12.3pt}\bodyfont\color{text} #1}}
+\newcommand{\project}[4]{\cventry{#2}{#1}{}{#3}{#4}\par\vspace{2.2mm}}
+\newcommand{\subhead}[1]{\par\noindent{\bodyfont\bfseries\fontsize{11.5pt}{14pt}\selectfont\scshape #1}\par\vspace{1mm}}
+\newcommand{\paper}[4]{\par\noindent{\bodyfont\fontsize{10pt}{13.3pt}\selectfont\color{black}\href{#2}{#1}}\\*
+{\bodyfontlight\fontsize{9.6pt}{12.2pt}\selectfont\color{text}#3}\\*
+{\bodyfont\fontsize{9.3pt}{12pt}\selectfont\color{awesome}\href{#2}{#4}}\par\vspace{1.8mm}}
+\newcommand{\outputitem}[3]{\par\noindent{\bodyfont\fontsize{9.6pt}{12.5pt}\selectfont\color{text}\textbf{#1}\enspace #2\enspace {\color{graytext}#3}}\par\vspace{1.6mm}}
+\newcommand{\own}{\underline{Mangyu Kong}}
+\name{Mangyu}{Kong}
+\position{Ph.D. Student, Yonsei University}
+\address{Seoul, Republic of Korea}
+\email{mangyu0929@yonsei.ac.kr}
+\homepage{kmk97.github.io}
+\github{kmk97}
+\hypersetup{pdftitle={Mangyu Kong - Curriculum Vitae},pdfauthor={Mangyu Kong}}
+\begin{document}
+\makecvheader[C]
+\makecvfooter{}{CV -- Mangyu Kong}{\thepage}
+\par\vspace{3mm}
+\cvsection{Education}
+\begin{cventries}
+\cventry{Ph.D. student, Electrical and Electronic Engineering (integrated M.S.–Ph.D. program)}
+{Yonsei University}{Seoul, South Korea}{Sep 2022 – Present}
+{\textit{Advisor:} \href{https://cilab.yonsei.ac.kr/}{\textcolor{awesome}{Prof. Euntai Kim}} \quad
+\textit{Lab:} Computational Intelligence Laboratory (CILAB)}
+\par\vspace{2.8mm}
+\cventry{B.S., Electrical and Electronic Engineering}
+{Yonsei University}{Seoul, South Korea}{2016 – 2022}{}
+\end{cventries}
+
+\cvsection{Publications}\par\vspace{2mm}
+\subhead{International Conference Papers}
+\paper{Rethinking Pose Refinement in 3D Gaussian Splatting under Pose Prior and Geometric Uncertainty}
+{https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Rethinking_Pose_Refinement_in_3D_Gaussian_Splatting_under_Pose_Prior_CVPR_2026_paper.html}
+{\own, Jaewon Lee, Seongwon Lee, Euntai Kim}{CVPR 2026}
+\paper{Graph-GSReg: Leveraging 3D Scene Graphs for Gaussian Splatting Registration}
+{https://lee-jaewon.github.io/Graph-GSReg/}{Jaewon Lee, \own, Euntai Kim}{ECCV 2026}
+\paper{Fast Global Localization on Neural Radiance Field}
+{https://doi.org/10.1109/ICRA55743.2025.11128297}{\own, Jaewon Lee, Seongwon Lee, Euntai Kim}{ICRA 2025}
+\paper{RoomNeRF: Representing Empty Room as Neural Radiance Fields for View Synthesis}
+{https://proceedings.bmvc2023.org/825/}{\own, Seongwon Lee, Euntai Kim}{BMVC 2023}
+
+\subhead{Preprints and Other Conference Work}
+\outputitem{DGS-SLAM.}{\href{https://arxiv.org/abs/2411.10722}{Gaussian Splatting SLAM in Dynamic Environment}.}{First author; arXiv, 2024.}
+\outputitem{GeomGS.}{\href{https://arxiv.org/abs/2501.13417}{LiDAR-Guided Geometry-Aware Gaussian Splatting for Robot Localization}.}{Co-author; arXiv, 2025.}
+\outputitem{ICCAS 2025.}{\href{https://ras.papercept.net/conferences/conferences/ICCAS25/program/ICCAS25_ContentListWeb_4.html}{Empowering 4D Gaussian Splatting with Semantic Feature Embeddings for Dynamic Scene Modeling}.}{First author; poster and extended abstract.}
+\outputitem{KRoC 2024.}{\href{https://cilab.yonsei.ac.kr/others/}{Fine to Coarse: A Multi-Decoder Approach for Detailed 3D Mapping in Grid-Based NeRF}.}{First author; domestic conference.}
+
+
+\newpage
+\cvsection{Selected Research Projects}
+\begin{cventries}
+\project{Multi-Robot Gaussian Splatting SLAM and 3D Scene Graph Map Fusion}
+{Hyundai Motor Company / Kia}{Jul 2026–Feb 2027}
+{Co-designed how scene-graph registration and map refinement fit into the multi-robot SLAM pipeline. Prepared kickoff and interim technical reviews.}
+\project{Physics-Informed 5D World Modeling for Manufacturing Data Generation}
+{MOTIR / KEIT}{Jul 2026–Mar 2030}
+{Developed Yonsei's research plan and review materials for physics-informed spatial intelligence and robot action modeling.}
+\project{Cooperative Mapping and Navigation for Multiple Indoor Mobile Robots}
+{MOTIE / KEIT}{Apr 2023–Dec 2026}
+{Coordinated cross-institution integration tests and preparations for a field demonstration at Incheon International Airport.}
+\project{5G Edge-Based Mobile Manipulation for Transport and Handling}
+{MSIT / KETI}{Apr 2022–Dec 2025}
+{Coordinated undergraduate data-labeling support and contributed to a follow-on technical proposal.}
+\project{AI Operating-Room Technologies for Single-Surgeon Procedures}
+{Korea Institute of Science and Technology (KIST)}{Oct 2021–Dec 2023}
+{Consolidated contributions from two Yonsei labs and prepared the third-year commissioned research plan.}
+\end{cventries}
+
+\cvsection{Technical Skills}
+\par\vspace{1.6mm}
+\noindent\begin{tabularx}{\textwidth}{@{}>{\raggedleft\arraybackslash}p{3.55cm}@{\hspace{3mm}}X@{}}
+\cvskill{Languages}{Python, C++, Bash/Shell}
+\cvskill{Robotics \& vision}{ROS / ROS 2, OpenCV, Open3D, Gaussian Splatting, NeRF}
+\cvskill{Machine learning \& tools}{PyTorch, CUDA extension workflows, Linux, Git, Conda}
+\cvskill{Web \& documents}{Jekyll / GitHub Pages, Markdown, LaTeX}
+\end{tabularx}
+
+
+\cvsection{Research Interests}\par\vspace{2mm}
+\begin{cvparagraph}
+3D mapping and localization, visual place recognition, vision-language-action models, and learning-based robot navigation.
+\end{cvparagraph}
+
+
+\cvsection{Patent Application}
+\vspace{2mm}
+\outputitem{KR 10-2026-0033106.}{\href{https://cilab.yonsei.ac.kr/patents_application/}{3D Gaussian splatting pose refinement with geometric uncertainty}.}{Co-inventor; filed Feb 2026.}
+
+
+\end{document}
