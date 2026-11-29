@@ -2,6 +2,10 @@
 
 A simple, clean, and responsive Jekyll theme for academics.
 
+## Maintaining Mangyu Kong's CV
+
+When a homepage update changes information covered by the CV, update the same facts in `_cv/Mangyu_Kong_CV.tex`. Build with XeLaTeX from `_cv/` using the bundled class and fonts, then copy the resulting PDF to `assets/pdf/Mangyu_Kong_CV.pdf`. Commit the source and PDF together with the homepage update. Verify the profile's CV link opens the updated PDF after deployment.
+
 ## Quick Links by Role
 
 - **Are you a coding agent?** → Read [`.github/copilot-instructions.md`](.github/copilot-instructions.md) first (tech stack, build, CI/CD, common pitfalls & solutions)
