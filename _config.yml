@@ -227,10 +227,6 @@ defaults:
       path: "_posts"
     values:
       published: false
-  - scope:
-      path: "_news"
-    values:
-      published: false
 
 sass:
   style: compressed
