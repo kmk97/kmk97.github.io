@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-One paper accepted at <a href="https://2025.ieee-icra.org/" target="_blank" rel="noopener">ICRA 2025</a>.
+One paper accepted to [ICRA 2025](https://doi.org/10.1109/ICRA55743.2025.11128297).
