@@ -28,7 +28,22 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "projects-dgs-slam",
+            },},{id: "news-one-paper-accepted-to-bmvc-2023",
+          title: 'One paper accepted to BMVC 2023.',
+          description: "",
+          section: "News",},{id: "news-one-paper-accepted-to-icra-2025",
+          title: 'One paper accepted to ICRA 2025.',
+          description: "",
+          section: "News",},{id: "news-one-paper-accepted-to-cvpr-2026",
+          title: 'One paper accepted to CVPR 2026.',
+          description: "",
+          section: "News",},{id: "news-one-paper-accepted-to-eccv-2026",
+          title: 'One paper accepted to ECCV 2026.',
+          description: "",
+          section: "News",},{id: "news-selected-for-a-bk21-commendation-from-the-national-research-foundation-of-korea",
+          title: 'Selected for a BK21 commendation from the National Research Foundation of Korea.',
+          description: "",
+          section: "News",},{id: "projects-dgs-slam",
           title: 'DGS-SLAM',
           description: "arXiv 2024 · Gaussian Splatting SLAM in dynamic environments",
           section: "Projects",handler: () => {
