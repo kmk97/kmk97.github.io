@@ -20,6 +20,9 @@
             <td>
               {% if item.inline %}
                 {{ item.content | markdownify | remove: '<p>' | remove: '</p>' | emojify }}
+                {% if item.paper_title %}
+                  <small class="d-block">{{ item.paper_title | escape }} <span class="text-nowrap">({{ item.author_role | escape }})</span></small>
+                {% endif %}
               {% else %}
                 <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
               {% endif %}

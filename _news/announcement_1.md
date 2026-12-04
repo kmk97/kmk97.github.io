@@ -2,6 +2,8 @@
 layout: post
 date: 2025-01-30
 inline: true
+paper_title: "Fast Global Localization on Neural Radiance Field"
+author_role: "First author"
 related_posts: false
 ---
 
