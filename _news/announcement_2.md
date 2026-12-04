@@ -3,7 +3,6 @@ layout: post
 date: 2026-02-21
 inline: true
 paper_title: "Rethinking Pose Refinement in 3D Gaussian Splatting under Pose Prior and Geometric Uncertainty"
-author_role: "First author"
 related_posts: false
 ---
 
