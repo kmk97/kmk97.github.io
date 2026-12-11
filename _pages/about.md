@@ -4,11 +4,6 @@ title: about
 permalink: /
 subtitle:
 
-# Selected publications use {% bibliography --group_by none %}; without sort they follow .bib file order.
-scholar:
-  sort_by: year
-  order: descending
-
 profile:
   align: right
   image: mangyukong2.jpg
